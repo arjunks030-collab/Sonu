@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | Home</title>
+    <meta name="description"
+        content="Welcome to my professional portfolio. Discover my projects, skills, and experience.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">Port<span>folio</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certification</a></li>
+        </ul>
+        <button class="hamburger">&#9776;</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container hero-container"
+            style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 3rem;">
+            <div class="hero-text reveal" style="flex: 1; min-width: 300px;">
+                <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Hi, I'm a Priyanka <br><span
+                        class="text-accent">Professional Developer</span></h1>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem; max-width: 500px;">I build premium, responsive, and
+                    beautiful web applications. Explore my work and let's create something amazing together.</p>
+                <div class="hero-buttons" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="resume.pdf" download class="btn btn-primary">Download Resume</a>
+                    <a href="mailto:your.email@example.com" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image reveal" style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                <div
+                    style="position: relative; border-radius: 50%; padding: 10px; background: linear-gradient(45deg, var(--primary-accent), var(--secondary-accent)); box-shadow: 0 0 30px rgba(102, 252, 241, 0.3);">
+                    <img src="photo.jpeg" alt="Profile Photo"
+                        style="width: 350px; height: 350px; object-fit: cover; border-radius: 50%; border: 5px solid var(--bg-color);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

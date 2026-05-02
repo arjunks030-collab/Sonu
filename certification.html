@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certification | Professional Portfolio</title>
+    <meta name="description" content="View my professional certifications.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .cert-card {
+            background: var(--surface-color);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid var(--glass-border);
+            transition: all var(--transition-speed);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-accent);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+        }
+
+        .cert-icon {
+            font-size: 4rem;
+            color: var(--primary-accent);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">Port<span>folio</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html" class="active">Certification</a></li>
+        </ul>
+        <button class="hamburger">&#9776;</button>
+    </nav>
+
+    <!-- Certification Section -->
+    <section id="certification">
+        <div class="container reveal">
+            <h2 class="section-title">My <span class="text-accent">Certifications</span></h2>
+            
+            <p style="text-align: center; margin-bottom: 3rem;">Here are my professional certifications. I continuously strive to learn and improve my skills.</p>
+            
+            <div class="cert-card reveal">
+                <div class="cert-icon">🏆</div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Professional Web Development</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Completed comprehensive training in modern web technologies.</p>
+                
+                <a href="certification.pdf" target="_blank" class="btn btn-primary">View Certificate</a>
+            </div>
+            
+            <!-- Future Certificates can be added here -->
+            <div style="text-align: center; margin-top: 3rem; color: var(--text-secondary);">
+                <p><i>More certifications will be added soon.</i></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+10
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Professional Portfolio</title>
+    <meta name="description" content="Learn more about my background, skills, and professional journey.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .skill-item {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+            transition: all var(--transition-speed);
+        }
+
+        .skill-item:hover {
+            border-color: var(--primary-accent);
+            transform: translateY(-5px);
+            background: rgba(102, 252, 241, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">Port<span>folio</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certification.html">Certification</a></li>
+        </ul>
+        <button class="hamburger">&#9776;</button>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container reveal">
+            <h2 class="section-title">About <span class="text-accent">Me</span></h2>
+
+            <div class="glass-card" style="display: flex; gap: 3rem; flex-wrap: wrap; align-items: center;">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="photo.jpeg" alt="Profile"
+                        style="width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                </div>
+                <div style="flex: 2; min-width: 300px;">
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Driven by passion, <br>built with precision.</h3>
+                    <p style="margin-bottom: 1.5rem;">I am a dedicated professional with a strong foundation in modern
+                        web technologies. I love transforming complex problems into simple, beautiful, and intuitive
+                        designs. My goal is to always build scalable and efficient solutions that provide excellent user
+                        experiences.</p>
+                    <p style="margin-bottom: 2rem;">When I'm not coding, you'll find me exploring new technologies,
+                        reading up on design trends, or planning my next big project.</p>
+
+                    <a href="resume.pdf" download class="btn btn-primary">Download Resume</a>
+                </div>
+            </div>
+
+            <div style="margin-top: 5rem;" class="reveal">
+                <h3 style="text-align: center; font-size: 2rem; margin-bottom: 1rem;">My Core <span
+                        class="text-accent">Skills</span></h3>
+                <div class="skills-grid">
+                    <div class="skill-item">HTML5</div>
+                    <div class="skill-item">CSS3 / Tailwind</div>
+                    <div class="skill-item">JavaScript (ES6+)</div>
+                    <div class="skill-item">React / Next.js</div>
+                    <div class="skill-item">Node.js</div>
+                    <div class="skill-item">UI / UX Design</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
